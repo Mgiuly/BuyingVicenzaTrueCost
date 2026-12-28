@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2C3E50">
+<meta name="description" content="Buying a home in Vicenza: from the listing price to the total you really pay — purchase taxes, notary fees and annual IMU, line by line.">
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}</script>
+<title>Buying in Vicenza: the true total cost — Giuliato&amp;Battistin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#2C3E50;--deep:#0D1F31;--line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.34);
+  --text:rgba(255,255,255,.88);--muted:rgba(255,255,255,.72);--white:#fff;
+  --teal:#0F766E;--teal-hover:#115E59;--mint:#32D296;--red:#E74C3C;--red-text:#FF9B8F;--amber:#B45309;
+  --sheet:#fff;--sheet-text:#2C3E50;--sheet-muted:#56677A;--sheet-line:#DCE1E6;--sheet-soft:#F4F6F8;
+  --font-display:'Montserrat','Helvetica Neue',Arial,sans-serif;--font-body:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;
+  --radius-panel:16px;--radius-field:10px;--radius-pill:9999px;
+  --shadow-panel:0 18px 40px -18px rgba(0,0,0,.55);--shadow-focus:0 0 0 3px rgba(50,210,150,.35);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{font-family:var(--font-body);font-size:15px;line-height:1.6;margin:0;padding:var(--space-5) var(--space-2) 96px;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+::selection{background:var(--mint);color:var(--deep)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+[hidden]{display:none!important}
+.container{max-width:960px;margin:0 auto}
+html.embedded body{padding-top:var(--space-2);padding-bottom:var(--space-4)}
+html.embedded .page-head .brand,html.embedded .page-head h1{display:none}
+html.embedded .page-head{margin-bottom:var(--space-3)}
+.page-head{text-align:center;margin-bottom:var(--space-4)}
+.page-head .brand{font-family:var(--font-display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 var(--space-2)}
+.page-head h1{font-family:var(--font-display);font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--white);margin:0;text-wrap:balance}
+.page-head .subtitle{margin:var(--space-2) auto 0;max-width:62ch;color:var(--muted)}
+.note{margin:0 0 var(--space-4);padding:var(--space-2) var(--space-3);background:rgba(250,145,90,.1);border:1px solid rgba(250,145,90,.4);border-radius:var(--radius-field);font-size:13.5px;line-height:1.6}
+.note strong{color:var(--white)}
+form{background:var(--deep);border:1px solid var(--line);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);padding:var(--space-5);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));column-gap:var(--space-5);row-gap:var(--space-5);align-items:start}
+@media (max-width:640px){form{padding:var(--space-3)}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset.wide{grid-column:1/-1}
+legend{float:left;width:100%;padding:0 0 var(--space-2);margin:0 0 var(--space-3);border-bottom:1px solid var(--line);font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.3;color:var(--white)}
+legend+*{clear:both}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:var(--space-2)}
+.field+.field{margin-top:var(--space-2)}
+.grid2 .field+.field{margin-top:0}
+.field>label,.choices-label{display:block;margin-bottom:6px;font-weight:600;font-size:13.5px}
+.field input[type=number],.field input[type=text],.field select{width:100%;padding:12px 14px;border:1px solid var(--line-strong);border-radius:var(--radius-field);font:inherit;font-size:16px;color:var(--white);background:var(--bg);font-variant-numeric:tabular-nums;transition:border-color .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+#w-zona,#w-zona>.field+.field,#w-zona>p+.field{margin-top:var(--space-2)}
+#h-zona:empty{display:none}
+#h-zona{margin-top:6px}
+.field select option,.field select optgroup{color:#1B2733;background:#fff}
+.field input:hover,.field select:hover{border-color:rgba(255,255,255,.55)}
+.field input:focus,.field select:focus{border-color:var(--mint);outline:none;box-shadow:var(--shadow-focus)}
+[aria-invalid=true]{border-color:var(--red)!important}
+.hint{font-size:12.5px;color:var(--muted);margin:5px 0 0;display:block;line-height:1.5}
+.warn{font-size:12.5px;color:#FFD3B5;margin:6px 0 0;display:block;line-height:1.5}
+.choices{display:grid;gap:2px}
+.choices.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));column-gap:var(--space-3)}
+.choice{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 4px;font-size:14px;cursor:pointer;line-height:1.4}
+.choice input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--mint);cursor:pointer}
+.box{margin-top:var(--space-2);padding:var(--space-2);background:rgba(255,255,255,.05);border-radius:var(--radius-field)}
+details.box summary{cursor:pointer;font-weight:600;font-size:14px;min-height:44px;display:flex;align-items:center}
+.tri{margin-top:var(--space-2);font-size:13.5px}
+.tri .src{padding:var(--space-1) 0;border-top:1px solid var(--line)}
+.tri .src b{color:var(--white)}
+.form-error{grid-column:1/-1;margin:0;text-align:center;color:var(--red-text);font-weight:600;font-size:14px}
+.btn{font-family:var(--font-display);color:#fff;display:inline-flex;justify-content:center;align-items:center;padding:16px 32px;min-height:48px;border:1px solid transparent;border-radius:var(--radius-pill);font-size:15px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background-color .2s var(--ease-out),transform .2s var(--ease-out)}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
+.btn-primary{background:var(--teal)}.btn-primary:hover{background:var(--teal-hover)}
+#btn-calc{grid-column:1/-1;justify-self:center;width:min(100%,380px);text-transform:uppercase}
+.results{margin-top:var(--space-5);background:var(--sheet);color:var(--sheet-muted);padding:var(--space-5);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);scroll-margin-top:var(--space-3)}
+@media (max-width:640px){.results{padding:var(--space-3)}}
+.results:focus{outline:none}
+.results.reveal{animation:reveal .5s var(--ease-out)}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.results.reveal{animation:none}.btn{transition:none}.btn:hover{transform:none}}
+.results h2{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--sheet-text);margin:0 0 var(--space-2);padding-top:var(--space-4);border-top:1px solid var(--sheet-line)}
+.results h2:first-child{padding-top:0;border-top:0}
+.kicker{margin:0;font-family:var(--font-display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.big{display:block;margin:6px 0 var(--space-1);font-family:var(--font-display);font-size:clamp(26px,5vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--sheet-text);font-variant-numeric:tabular-nums}
+.sheet-note{margin:0 0 var(--space-2);font-size:14px;overflow-wrap:anywhere}
+.results{min-width:0;max-width:100%}
+.container{min-width:0}
+.pill{display:inline-block;padding:2px 10px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700}
+.pill.ok{background:#DCFCE7;color:#14532D}.pill.ko{background:#FEE2E2;color:#7F1D1D}.pill.mid{background:#FEF3C7;color:#78350F}
+.tbl-wrap{overflow-x:auto;margin:0 0 var(--space-2)}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--sheet-line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:var(--font-display);font-size:12.5px;letter-spacing:.04em;color:var(--sheet-text);background:var(--sheet-soft)}
+tr.strong td{font-weight:700;color:var(--sheet-text)}
+td small{display:block;color:var(--sheet-muted);font-weight:400}
+.bars{display:grid;gap:var(--space-1);margin:var(--space-2) 0}
+.bar{display:grid;grid-template-columns:150px 1fr auto;gap:var(--space-1);align-items:center;font-size:13.5px}
+.bar .track{display:block;height:14px;background:var(--sheet-soft);border-radius:var(--radius-pill);overflow:hidden}
+.bar .fill{display:block;height:100%;background:var(--teal);border-radius:var(--radius-pill)}
+.bar.v .fill{background:var(--sheet-text)}.bar.c .fill{background:#32D296}
+@media (max-width:520px){.bar{grid-template-columns:1fr auto}.bar .track{grid-column:1/-1;order:3}}
+.list{margin:0;padding-left:20px;font-size:13.5px;overflow-wrap:anywhere}.list li+li{margin-top:6px}
+.results :focus-visible{outline-color:var(--teal)}
+
+/* Regole di «Buying in Vicenza», in coda allo stile comune (src/stile-comune.css, Progetti 6-11). */
+html{touch-action:manipulation}
+.page-head .subtitle{color:var(--text);font-size:16px;text-wrap:balance}
+.page-head .subtitle.small{margin-top:var(--space-1);color:var(--muted);font-size:14px;text-wrap:pretty}
+form{padding:var(--space-4) var(--space-5);row-gap:var(--space-4)}
+@media (max-width:640px){form{padding:var(--space-3)}}
+legend{display:flex;align-items:center;gap:12px}
+legend .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:var(--radius-pill);background:var(--teal);color:#fff;font-size:14px}
+.grid2{gap:var(--space-3) var(--space-4);align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.seg{display:grid;gap:var(--space-1)}
+.seg .choice{min-height:48px;padding:10px 14px;margin:0;border:1px solid var(--line-strong);border-radius:var(--radius-field);font-size:15px;transition:border-color .2s ease,background-color .2s ease}
+.seg .choice span{min-width:0}
+.seg .choice:has(input:checked){border-color:var(--mint);background:rgba(50,210,150,.08);color:var(--white)}
+.seg .choice:has(input:focus-visible){outline:2px solid var(--mint);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.seg .choice:hover{border-color:rgba(255,255,255,.55)}}
+.field input::placeholder{color:rgba(255,255,255,.62);opacity:1}
+.field-error{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--red-text)}
+.hint{font-size:13px}
+.sr-titolo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.results{margin-top:var(--space-4);color:var(--sheet-text)}
+.results h2{font-size:18px;text-wrap:balance}
+.results #res+h2{margin-top:var(--space-4)}
+.invito{margin:0;font-size:16px}
+.big{font-size:clamp(22px,4vw,32px);text-wrap:balance}
+.kicker+.big{margin-top:4px}
+.sheet-note{color:var(--sheet-muted);margin-bottom:var(--space-3)}
+.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+.spiega{margin:0 0 var(--space-2);padding:var(--space-2);background:#ECFDF5;border-left:3px solid var(--teal);border-radius:0 var(--radius-field) var(--radius-field) 0;font-size:15px}
+td,th{color:var(--sheet-text)}
+table.voci tbody th{text-align:left;font-weight:600;font-family:var(--font-body);background:none}
+table.voci tbody th small{display:block;margin-top:2px;font-weight:400;font-size:13px;color:var(--sheet-muted);max-width:60ch}
+td.v,th.v{white-space:nowrap;text-align:right}
+tr.strong th,tr.strong td{font-weight:700;background:var(--sheet-soft)}
+@media (max-width:460px){th,td{padding:10px 5px}table{font-size:13.5px}}
+.fee{margin:var(--space-2) 0 0;font-size:14.5px}
+.oha{margin:var(--space-4) 0 0;padding:var(--space-3);background:#ECFDF5;border:1px solid #99D5C9;border-radius:var(--radius-field)}
+.results .oha h2{margin:0 0 6px;padding:0;border:0;font-size:16px;color:var(--teal)}
+.oha .grande{margin:0;font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.35;text-wrap:balance}
+.oha p{margin:6px 0 0;font-size:14.5px}
+.avv{display:flex;gap:12px;align-items:flex-start;margin:0 0 var(--space-2);padding:var(--space-2);background:#FFF7ED;border:1px solid #FBD5A5;border-radius:var(--radius-field);color:#5F2A0C;font-size:15px}
+.avv p{margin:0;min-width:0}
+.avv svg{flex:none;width:22px;height:22px;margin-top:1px;fill:none;stroke:var(--amber);stroke-width:2;stroke-linecap:round}
+.limiti{margin:0 0 var(--space-2);padding:var(--space-2) var(--space-3);background:var(--sheet-soft);border-radius:var(--radius-field);font-size:15px}
+.fonte{margin:var(--space-2) 0 0;font-size:13px;color:var(--sheet-muted)}
+.invito-contatto{margin:var(--space-4) auto 0;max-width:56ch;text-align:center;font-size:16px;text-wrap:balance}
+.actions{margin-top:var(--space-2);display:flex;justify-content:center;gap:var(--space-2);flex-wrap:wrap}
+.btn{letter-spacing:.02em;padding:14px 28px;text-align:center;transition:background-color .2s ease,transform .16s var(--ease-out)}
+.btn:hover{transform:none}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-1px)}}
+.btn:active{transform:scale(.97)}
+.btn-secondary{background:transparent;border-color:var(--teal);color:var(--teal)}
+.btn-secondary:hover{background:#ECFDF5}
+.btn-link{text-decoration:none;background:var(--teal);color:#fff}
+.btn-link:hover{background:var(--teal-hover)}
+.print-only,.contatti{display:none}
+#res.reveal{animation:reveal .28s var(--ease-out)}
+@keyframes reveal-fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#res.reveal{animation:reveal-fade .2s ease}.btn,.btn:active{transform:none;transition:none}.seg .choice,.field input[type=text]{transition:none}}
+@media print{
+  @page{margin:11mm 13mm}
+  html{color-scheme:light;background:#fff}
+  body{background:#fff;color:#1B2733;padding:0!important;font-size:9.5pt;line-height:1.42}
+  .page-head{margin-bottom:8px;text-align:left}
+  .page-head .brand,.page-head h1{display:block!important}
+  .page-head .brand{margin-bottom:4px;font-size:8.5pt;color:#46566A}
+  .page-head h1{color:#1B2733;font-size:18pt}
+  .page-head .subtitle{margin:4px 0 0;font-size:10pt;color:#46566A}.page-head .subtitle.small{display:none}
+  form,.no-print{display:none!important}
+  .print-only{display:block}
+  .riepilogo{margin:0 0 10px;padding:8px 0;border-block:1px solid #DCE1E6;font-size:9pt}
+  .results{box-shadow:none;border-radius:0;padding:0;margin:0}
+  #res.reveal{animation:none}
+  .results h2{font-size:11.5pt;margin-bottom:6px;padding-top:10px;break-after:avoid}
+  .big{font-size:14pt;margin:2px 0}.sheet-note{font-size:8.5pt;margin-bottom:6px}
+  .spiega,.avv,.limiti,.fee,.oha p{font-size:8.5pt;line-height:1.35}
+  .spiega,.avv{padding:5px 10px;break-inside:avoid}.avv svg{width:15px;height:15px}
+  table{font-size:8.5pt}th,td{padding:4px 6px}table.voci tbody th small{font-size:8pt}tr{break-inside:avoid}
+  .oha{margin-top:8px;padding:8px 12px;break-inside:avoid}.oha .grande{font-size:11pt}
+  .limiti{padding:7px 10px;border:1px solid #DCE1E6;break-inside:avoid;margin-bottom:6px}
+  .fonte{font-size:8.5pt}.invito-contatto{display:none}
+  .contatti{display:block;margin-top:6px;font-size:9pt}
+}
+.page-head .subtitle{max-width:72ch}
+.big{margin-top:0}
+@media (max-width:520px){
+  table.voci thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.voci,table.voci tbody,table.voci tr{display:block;width:auto}
+  table.voci tr{display:grid;grid-template-columns:1fr auto;column-gap:var(--space-2);padding:10px 0;border-bottom:1px solid var(--sheet-line)}
+  table.voci tbody th,table.voci tbody td{display:block;padding:0;border:0}
+  table.voci tbody th small{grid-column:1/-1}
+  table.voci tr.strong{padding:10px 8px;background:var(--sheet-soft)}
+  table.voci tr.strong th,table.voci tr.strong td{background:none}
+  table.voci tr.nota{grid-template-columns:1fr}
+  table.voci tr.nota td{text-align:left;margin-top:4px;font-weight:700}
+}
+
+</style>
+</head>
+<body>
+<main class="container">
+<header class="page-head">
+  <p class="brand" translate="no">Giuliato&amp;Battistin · Utility</p>
+  <h1>Buying in Vicenza: the true total cost</h1>
+  <p class="subtitle">From the listing price to what you really pay — tax, notary and annual charges, line by line</p>
+  <p class="subtitle small">Four answers, and the result updates as you type. Everything is calculated in your browser: nothing you enter is saved or sent.</p>
+</header>
+
+<form id="f" novalidate autocomplete="off">
+  <fieldset class="wide">
+    <legend><span class="n" aria-hidden="true">1</span> The home</legend>
+    <div class="grid2">
+      <div class="field">
+        <label for="prezzo">Purchase price (€)</label>
+        <input type="text" id="prezzo" name="prezzo" inputmode="decimal" placeholder="e.g. 250,000…" aria-describedby="e-prezzo h-prezzo">
+        <span class="field-error" id="e-prezzo" role="alert" hidden></span>
+        <span class="hint" id="h-prezzo">The price in the listing, or the price you agreed.</span>
+      </div>
+      <div class="field">
+        <label for="rendita">Cadastral income — rendita catastale (€)</label>
+        <input type="text" id="rendita" name="rendita" inputmode="decimal" placeholder="e.g. 800…" aria-describedby="e-rendita h-rendita">
+        <span class="field-error" id="e-rendita" role="alert" hidden></span>
+        <span class="hint" id="h-rendita">The rendita catastale is the official cadastral income of the home. It is not the rent and not the price, and it rarely appears in listings — but in Italy it decides most of your purchase taxes. You can find it on the home’s cadastral record (visura catastale), on the previous purchase deed, or by asking the seller or the agency for it.</span>
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset class="wide">
+    <legend><span class="n" aria-hidden="true">2</span> You and the seller</legend>
+    <div class="grid2">
+      <div class="field">
+        <span class="choices-label" id="l-prima">First home (prima casa)</span>
+        <div class="seg due" role="radiogroup" aria-labelledby="l-prima" aria-describedby="h-prima">
+          <label class="choice"><input type="radio" name="prima" value="si"> <span>Yes, it will be my main home</span></label>
+          <label class="choice"><input type="radio" name="prima" value="no"> <span>No</span></label>
+        </div>
+        <span class="hint" id="h-prima">Your own answer: the page applies the rates to it and does not check the conditions.</span>
+      </div>
+      <div class="field">
+        <span class="choices-label" id="l-vend">Seller</span>
+        <div class="seg due" role="radiogroup" aria-labelledby="l-vend" aria-describedby="h-vend">
+          <label class="choice"><input type="radio" name="vend" value="private"> <span>Private seller</span></label>
+          <label class="choice"><input type="radio" name="vend" value="vat"> <span>Builder or developer — sale with VAT</span></label>
+        </div>
+        <span class="hint" id="h-vend">Buying from a company does not always mean VAT. A company sale is usually VAT-exempt and is taxed like a private sale, unless the company built or restored the home and sells within five years of the end of the works, or the seller chooses to charge VAT. If your seller is a company selling without VAT, use the private-seller calculation.</span>
+      </div>
+    </div>
+  </fieldset>
+</form>
+
+<p class="sr-titolo" id="stato" role="status"></p>
+
+<section class="results" aria-label="Result, notices and contact">
+  <div id="res"></div>
+
+  <h2>Limits of this estimate</h2>
+  <p class="limiti">This page gives an estimate on the figures you entered, for a home in the municipality of Vicenza bought by an individual. It is not a tax calculation for your case. It does not cover luxury homes (cadastral categories A/1, A/8 and A/9), non-residential property, land, or outbuildings bought separately. It does not include mortgage costs or the substitute tax on a loan, bank charges, insurance, utility connections, moving or furnishing costs, renovation, the annual TARI waste tax or ordinary condominium charges, and it says nothing about taxes in your home country. Notary fees in Italy are freely set: the range shown is an estimate, and your notary (notaio) gives the exact taxes and fees on your deed before you sign.</p>
+  <p class="limiti">Buying from a company does not always mean VAT. A company sale is usually VAT-exempt and is taxed like a private sale, unless the company built or restored the home and sells within five years of the end of the works, or the seller chooses to charge VAT. If your seller is a company selling without VAT, use the private-seller calculation.</p>
+  <p class="fonte">Rates and rules checked against official Italian sources; the IMU rate is the Municipality of Vicenza rate for 2026. Sources and check date are listed in the project file and are rechecked before publication.</p>
+
+  <p class="invito-contatto">Looking at a specific home in Vicenza? Talk to Giuliato &amp; Battistin about your case — and, if you are selling one too, ask for a private valuation.</p>
+  <div class="actions no-print">
+    <button type="button" class="btn btn-secondary" id="btn-print" hidden>Print or save the summary</button>
+    <a class="btn btn-link" href="https://giuliatobattistin.it/en/contacts" target="_top" rel="noopener">Talk to us about your case</a>
+  </div>
+  <div class="contatti" translate="no">Giuliato&amp;Battistin agenzia immobiliare · Corso SS. Felice e Fortunato 29, 36100 Vicenza, Italy · mgiuliato@giuliatobattistin.it · www.giuliatobattistin.it</div>
+</section>
+</main>
+
+<script>
+// Dati di fonte — Progetto 12. Ogni valore ha la sua fonte in FONTI.md / NOTAIO.md.
+// Importi in centesimi di euro; aliquote come frazioni intere (numeratore/denominatore).
+const DATI = Object.freeze({
+  verificatoIl: '2026-12-28',
+  registro: Object.freeze({
+    rivalutazione: [105, 100],            // rendita × 1,05
+    moltiplicatorePrima: 110,             // prezzo-valore prima casa
+    moltiplicatoreSeconda: 120,           // prezzo-valore altri casi
+    aliquotaPrima: [2, 100],              // 2%
+    aliquotaSeconda: [9, 100],            // 9%
+    minimoCent: 100000,                   // 1.000 €
+    ipotecariaCent: 5000,                 // 50 €
+    catastaleCent: 5000,                  // 50 €
+    arrotondaAllEuro: true                // D.Lgs. 123/2025, dal 1/1/2027 (RISCONTRO-S1 § 4)
+  }),
+  iva: Object.freeze({
+    aliquotaPrima: [4, 100],              // 4%
+    aliquotaSeconda: [10, 100],           // 10%
+    registroFissoCent: 20000,             // 200 €
+    ipotecariaFissaCent: 20000,           // 200 €
+    catastaleFissaCent: 20000             // 200 €
+  }),
+  imu: Object.freeze({
+    comune: 'Vicenza', anno: 2026, delibera: 'C.C. n. 135 del 22/12/2025',
+    moltiplicatore: 160,
+    aliquota: [106, 10000]                // 1,06%
+  }),
+  // Fasce notaio DEFINITIVE, approvate da Marco il 28/12/2026 (RISCONTRO-S1 § 5).
+  // finoACent = estremo superiore incluso; null = oltre l'ultimo confine.
+  notaio: Object.freeze([
+    Object.freeze({ finoACent: 15000000, lowCent: 200000, highCent: 350000 }),
+    Object.freeze({ finoACent: 30000000, lowCent: 250000, highCent: 450000 }),
+    Object.freeze({ finoACent: 50000000, lowCent: 350000, highCent: 600000 }),
+    Object.freeze({ finoACent: null,     lowCent: 500000, highCent: 850000 })
+  ])
+});
+
+// Motore — Progetto 12, SPEC § 4 con le decisioni del RISCONTRO-S1.
+// Lavora in centesimi interi; nessun float nei passaggi monetari.
+
+
+// Divisione intera con arrotondamento al più vicino, mezzi per eccesso (valori ≥ 0).
+function roundDiv(n, d) { return Math.floor((2 * n + d) / (2 * d)); }
+
+// Euro (numero o stringa) → centesimi interi, oppure null se non valido, vuoto, zero o negativo.
+function toCent(v) {
+  if (v === null || v === undefined) return null;
+  const s = typeof v === 'string' ? v.trim().replace(/[\s,€]/g, '') : v;
+  if (s === '') return null;
+  const n = Number(s);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  return Math.round(n * 100);
+}
+
+function fasciaNotaio(pCent) {
+  return DATI.notaio.find(f => f.finoACent === null || pCent <= f.finoACent);
+}
+
+// input: { price, rendita, firstHome: boolean, seller: 'private' | 'vat' }
+function calcola(input) {
+  const errors = {};
+  const P = toCent(input.price), R = toCent(input.rendita);
+  if (P === null) errors.price = 'Enter the purchase price in euros, above zero.';
+  if (R === null) errors.rendita = 'Enter the rendita catastale in euros, above zero.';
+  if (typeof input.firstHome !== 'boolean') errors.firstHome = 'Choose whether this will be your first home in Italy.';
+  if (input.seller !== 'private' && input.seller !== 'vat') errors.seller = 'Choose the type of seller.';
+  if (Object.keys(errors).length) return { ok: false, errors };
+
+  const prima = input.firstHome;
+  let main, fixed;
+  if (input.seller === 'private') {
+    const g = DATI.registro;
+    const molt = prima ? g.moltiplicatorePrima : g.moltiplicatoreSeconda;
+    const baseCent = roundDiv(R * g.rivalutazione[0] * molt, g.rivalutazione[1]);
+    const [an, ad] = prima ? g.aliquotaPrima : g.aliquotaSeconda;
+    const grezzoCent = roundDiv(baseCent * an, ad);
+    const arrotCent = g.arrotondaAllEuro ? roundDiv(grezzoCent, 100) * 100 : grezzoCent;
+    const minimoApplicato = arrotCent < g.minimoCent;
+    main = { kind: 'registration', baseCent, baseIs: 'cadastral', rate: [an, ad],
+             grezzoCent, arrotCent, minimoApplicato,
+             amountCent: Math.max(g.minimoCent, arrotCent) };
+    fixed = [{ kind: 'mortgageRegistry', amountCent: g.ipotecariaCent },
+             { kind: 'cadastral', amountCent: g.catastaleCent }];
+  } else {
+    const v = DATI.iva;
+    const [an, ad] = prima ? v.aliquotaPrima : v.aliquotaSeconda;
+    main = { kind: 'vat', baseCent: P, baseIs: 'price', rate: [an, ad],
+             amountCent: roundDiv(P * an, ad) };
+    fixed = [{ kind: 'registrationFixed', amountCent: v.registroFissoCent },
+             { kind: 'mortgageRegistry', amountCent: v.ipotecariaFissaCent },
+             { kind: 'cadastral', amountCent: v.catastaleFissaCent }];
+  }
+  const fixedCent = fixed.reduce((s, f) => s + f.amountCent, 0);
+  const taxesTotalCent = main.amountCent + fixedCent;
+  const f = fasciaNotaio(P);
+  const notary = { lowCent: f.lowCent, highCent: f.highCent };
+  const grandTotal = { lowCent: P + taxesTotalCent + f.lowCent, highCent: P + taxesTotalCent + f.highCent };
+
+  let imu;
+  if (prima) imu = { mainHome: true, amountCent: 0 };
+  else {
+    const m = DATI.imu;
+    const baseCent = roundDiv(R * DATI.registro.rivalutazione[0] * m.moltiplicatore, DATI.registro.rivalutazione[1]);
+    imu = { mainHome: false, baseCent, rate: m.aliquota, amountCent: roundDiv(baseCent * m.aliquota[0], m.aliquota[1]) };
+  }
+  return { ok: true, regime: input.seller === 'private' ? 'registration' : 'vat',
+           priceCent: P, renditaCent: R, main, fixed, fixedCent, taxesTotalCent,
+           notary, grandTotal, imu };
+}
+
+// Visualizzazione in euro interi (mezzo euro per eccesso).
+function euroInteri(cent) { return roundDiv(cent, 100); }
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
+  var eurTxt = function (c) { return '€' + fmt.format(euroInteri(c)); };
+  var eur = function (c) { return '<span class="nw">' + eurTxt(c) + '</span>'; };
+  var pct = function (r) { return String(r[0] * 100 / r[1]).replace(/\.?0+$/, '') + '%'; };
+  var toccati = {};
+
+  // Accetta «250,000», «250000», «250,000.50» e la forma italiana «250.000», «250.000,50», «800,50».
+  function numero(raw) {
+    var s = String(raw).replace(/[\s€]/g, '');
+    if (s === '') return null;
+    if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(s)) s = s.replace(/,/g, '');
+    else if (/^\d{1,3}(\.\d{3})+(,\d{1,2})?$/.test(s)) s = s.replace(/\./g, '').replace(',', '.');
+    else if (/^\d+,\d{1,2}$/.test(s)) s = s.replace(',', '.');
+    return /^-?\d+(\.\d{1,2})?$/.test(s) ? Number(s) : NaN;
+  }
+  var MSG = {
+    prezzo: ['Enter the purchase price, above zero.', '250,000'],
+    rendita: ['Enter the rendita catastale, above zero. If you do not have it yet, ask the seller or the agency.', '800']
+  };
+  function campo(id) {
+    var el = $(id), v = numero(el.value), msg = '';
+    if (v === null || (!isNaN(v) && v <= 0)) msg = MSG[id][0];
+    else if (isNaN(v)) msg = 'Use numbers only, for example ' + MSG[id][1] + '.';
+    else if (v > 1e9) msg = 'This amount is too large. Check the number of zeros.';
+    var mostra = !!msg && (toccati[id] || v !== null);
+    el.setAttribute('aria-invalid', mostra ? 'true' : 'false');
+    $('e-' + id).hidden = !mostra;
+    if ($('e-' + id).textContent !== (mostra ? msg : '')) $('e-' + id).textContent = mostra ? msg : '';
+    return msg ? null : v;
+  }
+  var radio = function (n) { var r = document.querySelector('input[name=' + n + ']:checked'); return r ? r.value : null; };
+  var elenco = function (a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; };
+
+  function risultato(r, i) {
+    var h = [], m = r.main, reg = r.regime === 'registration';
+    var oggi = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long' }).format(new Date());
+    h.push('<div class="print-only riepilogo"><strong>Summary, ' + oggi + '.</strong> You entered: purchase price ' + eur(r.priceCent) + ', rendita catastale ' + eur(r.renditaCent) +
+      ', ' + (i.firstHome ? 'first home (your answer)' : 'not a first home') + ', ' + (reg ? 'private seller' : 'builder or developer, sale with VAT') + '.</div>');
+    h.push('<p class="big" id="r-tasse">Taxes and fixed charges: ' + eur(r.taxesTotalCent) + '</p>');
+    h.push('<p class="sheet-note">Exact on the figures you entered. ' + (reg ? 'Registration tax on the cadastral value, plus two fixed charges.' : 'VAT on the price, plus three fixed charges.') + '</p>');
+    h.push('<p class="big range" id="r-totale">Estimated total to buy: ' + eur(r.grandTotal.lowCent) + ' – ' + eur(r.grandTotal.highCent) + '</p>');
+    h.push('<p class="sheet-note">Price + taxes + notary. A range, because notary fees are freely set. The agency fee is not included.</p>');
+    if (i.firstHome) h.push('<div class="avv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg><p id="r-prima">First-home benefits have conditions — including, for buyers moving from abroad, transferring your residence to Italy within 18 months of the deed, and not owning another home bought with the same benefits. This page applies the rates to the answer you gave; your notary confirms that you qualify.</p></div>');
+
+    h.push('<h2>Line by line</h2>');
+    if (reg) h.push('<p class="spiega" id="r-pv">Buying from a private seller, Italy lets you pay the registration tax on the cadastral value — usually well below the price — instead of on the price itself. That is why the tax below is smaller than the percentage of the price you may have expected.</p>');
+    var righe = [['Purchase price', 'What you pay the seller', r.priceCent]];
+    if (reg) {
+      var molt = i.firstHome ? DATI.registro.moltiplicatorePrima : DATI.registro.moltiplicatoreSeconda;
+      var nota = pct(m.rate) + ' of the cadastral value ' + eur(m.baseCent) + ' (rendita ' + eur(r.renditaCent) + ' × 1.05 × ' + molt + '), not of the price';
+      if (m.minimoApplicato) nota += '. That gives ' + eur(m.arrotCent) + ', below the legal minimum, so the minimum of ' + eur(m.amountCent) + ' applies';
+      righe.push(['Registration tax (imposta di registro)', nota, m.amountCent]);
+      righe.push(['Mortgage registry tax (imposta ipotecaria)', 'Fixed amount', r.fixed[0].amountCent]);
+      righe.push(['Cadastral tax (imposta catastale)', 'Fixed amount', r.fixed[1].amountCent]);
+    } else {
+      righe.push(['VAT (IVA)', pct(m.rate) + ' of the price ' + eur(m.baseCent) + (i.firstHome ? ', first-home rate' : ''), m.amountCent]);
+      righe.push(['Registration tax (imposta di registro)', 'Fixed amount with VAT', r.fixed[0].amountCent]);
+      righe.push(['Mortgage registry tax (imposta ipotecaria)', 'Fixed amount with VAT', r.fixed[1].amountCent]);
+      righe.push(['Cadastral tax (imposta catastale)', 'Fixed amount with VAT', r.fixed[2].amountCent]);
+    }
+    h.push('<div class="tbl-wrap"><table class="voci"><caption class="sr-titolo">Purchase costs line by line</caption><thead><tr><th scope="col">Item</th><th scope="col" class="v">Amount</th></tr></thead><tbody>');
+    righe.forEach(function (x) { h.push('<tr><th scope="row">' + x[0] + '<small>' + x[1] + '</small></th><td class="v">' + eur(x[2]) + '</td></tr>'); });
+    h.push('<tr class="strong"><th scope="row">Taxes and fixed charges</th><td class="v">' + eur(r.taxesTotalCent) + '</td></tr>');
+    h.push('<tr class="nota"><th scope="row">Notary fees (notaio) — estimate<small>Fee and deed expenses, with VAT on the fee; the taxes above are listed separately. The range allows for the interpreter and the translation of the deed, which a buyer who does not understand Italian legally needs when signing.</small></th><td class="v">' + eur(r.notary.lowCent) + ' – ' + eur(r.notary.highCent) + '</td></tr>');
+    h.push('<tr class="strong"><th scope="row">Estimated total to buy</th><td class="v">' + eur(r.grandTotal.lowCent) + ' – ' + eur(r.grandTotal.highCent) + '</td></tr>');
+    h.push('</tbody></table></div>');
+    h.push('<p class="fee" id="r-fee">Agency fee: terms agreed in advance, together and in writing. It is not included in the totals above because it is set case by case before any commitment.</p>');
+
+    h.push('<div class="oha imu"><h2>Every year after you buy: IMU</h2>');
+    if (r.imu.mainHome) h.push('<p class="grande" id="r-imu">€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)</p>');
+    else h.push('<p class="grande" id="r-imu">' + eur(r.imu.amountCent) + ' a year</p><p><strong>' + pct(r.imu.rate) + ', the Vicenza rate for ' + DATI.imu.anno + '</strong>, applied to the IMU value ' + eur(r.imu.baseCent) + ' (rendita ' + eur(r.renditaCent) + ' × 1.05 × 160).</p>');
+    h.push('<p>IMU is the annual municipal property tax. The rate is the Municipality of Vicenza rate for 2026 and does not apply to other towns. It is a yearly cost, so it is not part of the total to buy.</p></div>');
+    return h.join('');
+  }
+
+  var ultimo = null, prima = true;
+  var annunciaT; function annuncia(t) { clearTimeout(annunciaT); annunciaT = setTimeout(function () { $('stato').textContent = t; }, 600); }
+  function render() {
+    var p = campo('prezzo'), q = campo('rendita'), pr = radio('prima'), vd = radio('vend'), html, r = null, testo;
+    if (p === null || q === null || !pr || !vd) {
+      var err = function (id) { return $(id).getAttribute('aria-invalid') === 'true'; };
+      var correggi = [err('prezzo') && 'the purchase price', err('rendita') && 'the rendita catastale'].filter(Boolean);
+      var manca = [p === null && !err('prezzo') && 'the purchase price', q === null && !err('rendita') && 'the rendita catastale', !pr && 'whether it will be your first home', !vd && 'the type of seller'].filter(Boolean);
+      testo = correggi.length ? 'To see the result, correct ' + elenco(correggi) + (manca.length ? ', then add ' + elenco(manca) : '') + '.' : 'To see what you will actually pay, add ' + elenco(manca) + '.';
+      html = '<p class="invito">' + testo + '</p>';
+      prima = true; $('res').classList.remove('reveal'); $('btn-print').hidden = true;
+    } else {
+      var i = { price: p, rendita: q, firstHome: pr === 'si', seller: vd };
+      r = calcola(i);
+      html = risultato(r, i); $('btn-print').hidden = false;
+      testo = 'Taxes and fixed charges ' + eurTxt(r.taxesTotalCent) + '. Estimated total to buy ' + eurTxt(r.grandTotal.lowCent) + ' to ' + eurTxt(r.grandTotal.highCent) + '.';
+    }
+    if (html === ultimo) return;
+    var primoAvvio = ultimo === null;
+    ultimo = html; $('res').innerHTML = html;
+    if (r && prima) { $('res').classList.add('reveal'); prima = false; }
+    if (!primoAvvio) annuncia(testo);
+  }
+  $('f').addEventListener('input', render);
+  $('f').addEventListener('change', render);
+  $('f').addEventListener('focusout', function (e) { if (e.target.type === 'text') { toccati[e.target.id] = true; render(); } });
+  $('f').addEventListener('submit', function (e) { e.preventDefault(); });
+  $('btn-print').addEventListener('click', function () { window.print(); });
+  render();
+
+  // Altezza dinamica nell'iframe — stesso protocollo delle utility pubblicate
+  (function () {
+    if (window.parent === window) return;
+    var last = 0;
+    var send = function () {
+      var height = Math.ceil(document.body.getBoundingClientRect().height);
+      if (height && height !== last) { last = height; window.parent.postMessage({ source: 'gb-calcolatore', type: 'height', height: height }, '*'); }
+    };
+    if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.body);
+    window.addEventListener('load', send); send();
+  })();
+})();
+
+</script>
+</body>
+</html>

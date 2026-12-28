@@ -1,0 +1,205 @@
+{
+  "casi": {
+    "A": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €1,948",
+      "totale": "Estimated total to buy: €254,448 – €256,448",
+      "imu": "€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)",
+      "prima": true,
+      "pv": true,
+      "righe": 7
+    },
+    "B": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €9,172",
+      "totale": "Estimated total to buy: €261,672 – €263,672",
+      "imu": "€1,425 a year",
+      "prima": false,
+      "pv": true,
+      "righe": 7
+    },
+    "C": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €1,100",
+      "totale": "Estimated total to buy: €83,100 – €84,600",
+      "imu": "€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)",
+      "prima": true,
+      "pv": true,
+      "righe": 7
+    },
+    "D": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €12,600",
+      "totale": "Estimated total to buy: €315,100 – €317,100",
+      "imu": "€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)",
+      "prima": true,
+      "pv": false,
+      "righe": 8
+    },
+    "E": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €40,600",
+      "totale": "Estimated total to buy: €444,100 – €446,600",
+      "imu": "€1,781 a year",
+      "prima": false,
+      "pv": false,
+      "righe": 8
+    },
+    "F": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €5,770",
+      "totale": "Estimated total to buy: €188,270 – €190,270",
+      "imu": "€890 a year",
+      "prima": false,
+      "pv": true,
+      "righe": 7
+    },
+    "G": {
+      "ok": true,
+      "tasse": "Taxes and fixed charges: €1,895",
+      "totale": "Estimated total to buy: €204,395 – €206,395",
+      "imu": "€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)",
+      "prima": true,
+      "pv": true,
+      "righe": 7
+    }
+  },
+  "axe": {
+    "vuota": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 34
+    },
+    "A": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "B": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "C": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "D": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "E": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "F": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "G": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "A375": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "A768": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 40
+    },
+    "errori": {
+      "violazioni": [],
+      "incomplete": [],
+      "superate": 34
+    }
+  },
+  "larghezze": {
+    "375A": [],
+    "375C": [],
+    "375E": [],
+    "768A": [],
+    "768C": [],
+    "768E": [],
+    "1024A": [],
+    "1024C": [],
+    "1024E": [],
+    "1440A": [],
+    "1440C": [],
+    "1440E": [],
+    "320C": []
+  },
+  "vuota": "To see what you will actually pay, add the purchase price, the rendita catastale, whether it will be your first home and the type of seller.",
+  "formati": [
+    "250,000 → €250,000,",
+    "250000 → €250,000,",
+    "250.000 → €250,000,",
+    "250,000.50 → €250,001,",
+    "250.000,50 → €250,001,",
+    "€ 250 000 → €250,000,",
+    "abc → Use numbers only, for example 250,000.",
+    "-5 → Enter the purchase price, above zero.",
+    "0 → Enter the purchase price, above zero."
+  ],
+  "errori": [
+    "Use numbers only, for example 250,000.",
+    "Enter the rendita catastale, above zero. If you do not have it yet, ask the seller or the agency.",
+    "true",
+    "To see the result, correct the purchase price and the rendita catastale, then add whether it will be your first home and the type of seller."
+  ],
+  "tab": [
+    "prezzo",
+    "rendita",
+    "prima=si",
+    "vend=private",
+    "btn-print",
+    "=undefined",
+    "prezzo"
+  ],
+  "frecce": [
+    "vat",
+    "Taxes and fixed charges: €10,600"
+  ],
+  "annuncio": "Taxes and fixed charges €10,600. Estimated total to buy €263,100 to €265,100.",
+  "movimentoRidotto": [
+    "reveal-fade",
+    "0s"
+  ],
+  "senzaPointer": [],
+  "rete": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ],
+  "memoria": [
+    "",
+    0
+  ],
+  "iframe": {
+    "apertura": [
+      2054,
+      2099,
+      2054
+    ],
+    "dopo": {
+      "ultimo": 3309,
+      "altezza": "3309px",
+      "classe": "embedded",
+      "h1": "none",
+      "brand": "none",
+      "corpo": 3309,
+      "scorre": false,
+      "target": "_top"
+    }
+  },
+  "pagineStampa": {
+    "A": 2,
+    "E": 2
+  }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2C3E50">
+<meta name="description" content="Buying a home in Vicenza: from the listing price to the total you really pay — purchase taxes, notary fees and annual IMU, line by line.">
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}</script>
+<title>Buying in Vicenza: the true total cost — Giuliato&amp;Battistin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/*STILE_COMUNE*/
+/*STILE*/
+</style>
+</head>
+<body>
+<main class="container">
+<header class="page-head">
+  <p class="brand" translate="no">Giuliato&amp;Battistin · Utility</p>
+  <h1>Buying in Vicenza: the true total cost</h1>
+  <p class="subtitle">From the listing price to what you really pay — tax, notary and annual charges, line by line</p>
+  <p class="subtitle small">Four answers, and the result updates as you type. Everything is calculated in your browser: nothing you enter is saved or sent.</p>
+</header>
+
+<form id="f" novalidate autocomplete="off">
+  <fieldset class="wide">
+    <legend><span class="n" aria-hidden="true">1</span> The home</legend>
+    <div class="grid2">
+      <div class="field">
+        <label for="prezzo">Purchase price (€)</label>
+        <input type="text" id="prezzo" name="prezzo" inputmode="decimal" placeholder="e.g. 250,000…" aria-describedby="e-prezzo h-prezzo">
+        <span class="field-error" id="e-prezzo" role="alert" hidden></span>
+        <span class="hint" id="h-prezzo">The price in the listing, or the price you agreed.</span>
+      </div>
+      <div class="field">
+        <label for="rendita">Cadastral income — rendita catastale (€)</label>
+        <input type="text" id="rendita" name="rendita" inputmode="decimal" placeholder="e.g. 800…" aria-describedby="e-rendita h-rendita">
+        <span class="field-error" id="e-rendita" role="alert" hidden></span>
+        <span class="hint" id="h-rendita">The rendita catastale is the official cadastral income of the home. It is not the rent and not the price, and it rarely appears in listings — but in Italy it decides most of your purchase taxes. You can find it on the home’s cadastral record (visura catastale), on the previous purchase deed, or by asking the seller or the agency for it.</span>
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset class="wide">
+    <legend><span class="n" aria-hidden="true">2</span> You and the seller</legend>
+    <div class="grid2">
+      <div class="field">
+        <span class="choices-label" id="l-prima">First home (prima casa)</span>
+        <div class="seg due" role="radiogroup" aria-labelledby="l-prima" aria-describedby="h-prima">
+          <label class="choice"><input type="radio" name="prima" value="si"> <span>Yes, it will be my main home</span></label>
+          <label class="choice"><input type="radio" name="prima" value="no"> <span>No</span></label>
+        </div>
+        <span class="hint" id="h-prima">Your own answer: the page applies the rates to it and does not check the conditions.</span>
+      </div>
+      <div class="field">
+        <span class="choices-label" id="l-vend">Seller</span>
+        <div class="seg due" role="radiogroup" aria-labelledby="l-vend" aria-describedby="h-vend">
+          <label class="choice"><input type="radio" name="vend" value="private"> <span>Private seller</span></label>
+          <label class="choice"><input type="radio" name="vend" value="vat"> <span>Builder or developer — sale with VAT</span></label>
+        </div>
+        <span class="hint" id="h-vend">Buying from a company does not always mean VAT. A company sale is usually VAT-exempt and is taxed like a private sale, unless the company built or restored the home and sells within five years of the end of the works, or the seller chooses to charge VAT. If your seller is a company selling without VAT, use the private-seller calculation.</span>
+      </div>
+    </div>
+  </fieldset>
+</form>
+
+<p class="sr-titolo" id="stato" role="status"></p>
+
+<section class="results" aria-label="Result, notices and contact">
+  <div id="res"></div>
+
+  <h2>Limits of this estimate</h2>
+  <p class="limiti">This page gives an estimate on the figures you entered, for a home in the municipality of Vicenza bought by an individual. It is not a tax calculation for your case. It does not cover luxury homes (cadastral categories A/1, A/8 and A/9), non-residential property, land, or outbuildings bought separately. It does not include mortgage costs or the substitute tax on a loan, bank charges, insurance, utility connections, moving or furnishing costs, renovation, the annual TARI waste tax or ordinary condominium charges, and it says nothing about taxes in your home country. Notary fees in Italy are freely set: the range shown is an estimate, and your notary (notaio) gives the exact taxes and fees on your deed before you sign.</p>
+  <p class="limiti">Buying from a company does not always mean VAT. A company sale is usually VAT-exempt and is taxed like a private sale, unless the company built or restored the home and sells within five years of the end of the works, or the seller chooses to charge VAT. If your seller is a company selling without VAT, use the private-seller calculation.</p>
+  <p class="fonte">Rates and rules checked against official Italian sources; the IMU rate is the Municipality of Vicenza rate for 2026. Sources and check date are listed in the project file and are rechecked before publication.</p>
+
+  <p class="invito-contatto">Looking at a specific home in Vicenza? Talk to Giuliato &amp; Battistin about your case — and, if you are selling one too, ask for a private valuation.</p>
+  <div class="actions no-print">
+    <button type="button" class="btn btn-secondary" id="btn-print" hidden>Print or save the summary</button>
+    <a class="btn btn-link" href="https://giuliatobattistin.it/en/contacts" target="_top" rel="noopener">Talk to us about your case</a>
+  </div>
+  <div class="contatti" translate="no">Giuliato&amp;Battistin agenzia immobiliare · Corso SS. Felice e Fortunato 29, 36100 Vicenza, Italy · mgiuliato@giuliatobattistin.it · www.giuliatobattistin.it</div>
+</section>
+</main>
+
+<script>
+/*DATI*/
+/*CALCOLO*/
+/*UI*/
+</script>
+</body>
+</html>
