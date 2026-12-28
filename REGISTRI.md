@@ -6,7 +6,7 @@ Da copiare nel Registro URL e nel Registro di manutenzione. Hash e indirizzo si 
 
 | Progetto | Pagina | Repository | Commit | Indirizzo GitHack | Pubblicata | Verifica dal vivo |
 |---|---|---|---|---|---|---|
-| 12 — Buying in Vicenza: the true total cost | `buying-in-vicenza-true-cost.html` | Mgiuly/BuyingVicenzaTrueCost (pubblico) | HASH | https://rawcdn.githack.com/Mgiuly/BuyingVicenzaTrueCost/HASH/buying-in-vicenza-true-cost.html | DATA | Muse, da fare |
+| 12 — Buying in Vicenza: the true total cost | `buying-in-vicenza-true-cost.html` | Mgiuly/BuyingVicenzaTrueCost (pubblico) | `66af8fbc6939a11ae6fa7779a1fa8d9b6012c7ae` | https://rawcdn.githack.com/Mgiuly/BuyingVicenzaTrueCost/66af8fbc6939a11ae6fa7779a1fa8d9b6012c7ae/buying-in-vicenza-true-cost.html | 28/12/2026 | Muse, da fare |
 
 ## Registro di manutenzione
 
