@@ -40,7 +40,7 @@
       ', ' + (i.firstHome ? 'first home (your answer)' : 'not a first home') + ', ' + (reg ? 'private seller' : 'builder or developer, sale with VAT') + '.</div>');
     h.push('<p class="big" id="r-tasse">Taxes and fixed charges: ' + eur(r.taxesTotalCent) + '</p>');
     h.push('<p class="sheet-note">Exact on the figures you entered. ' + (reg ? 'Registration tax on the cadastral value, plus two fixed charges.' : 'VAT on the price, plus three fixed charges.') + '</p>');
-    h.push('<p class="big range" id="r-totale">Estimated total to buy: ' + eur(r.grandTotal.lowCent) + ' – ' + eur(r.grandTotal.highCent) + '</p>');
+    h.push('<p class="big range" id="r-totale">Estimated total to buy: <span class="nw" id="r-tot-lo">' + eurTxt(r.grandTotal.lowCent) + '</span> – <span class="nw" id="r-tot-hi">' + eurTxt(r.grandTotal.highCent) + '</span></p>');
     h.push('<p class="sheet-note">Price + taxes + notary. A range, because notary fees are freely set. The agency fee is not included.</p>');
     if (i.firstHome) h.push('<div class="avv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg><p id="r-prima">First-home benefits have conditions — including, for buyers moving from abroad, transferring your residence to Italy within 18 months of the deed, and not owning another home bought with the same benefits. This page applies the rates to the answer you gave; your notary confirms that you qualify.</p></div>');
 
@@ -75,7 +75,7 @@
     return h.join('');
   }
 
-  var ultimo = null, prima = true;
+  var ultimo = null, prima = true, totPrec = null;
   var annunciaT; function annuncia(t) { clearTimeout(annunciaT); annunciaT = setTimeout(function () { $('stato').textContent = t; }, 600); }
   function render() {
     var p = campo('prezzo'), q = campo('rendita'), pr = radio('prima'), vd = radio('vend'), html, r = null, testo;
@@ -95,6 +95,15 @@
     if (html === ultimo) return;
     var primoAvvio = ultimo === null;
     ultimo = html; $('res').innerHTML = html;
+    if (r && window.GBMotion) {
+      // Ogni ridisegno riparte dalla cifra mostrata in quell'istante; prima del primo fotogramma la cella mostra il valore di partenza.
+      var cur = totPrec || (totPrec = [0, 0]);
+      [['r-tot-lo', r.grandTotal.lowCent], ['r-tot-hi', r.grandTotal.highCent]].forEach(function (x, k) {
+        var el = $(x[0]), da = cur[k];
+        el.textContent = eurTxt(Math.round(da));
+        GBMotion.animateNumber(el, x[1], { from: da, format: function (v) { cur[k] = v; return eurTxt(Math.round(v)); } });
+      });
+    } else if (!r) totPrec = null;
     if (r && prima) { $('res').classList.add('reveal'); prima = false; }
     if (!primoAvvio) annuncia(testo);
   }

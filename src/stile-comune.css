@@ -62,7 +62,7 @@ details.box summary{cursor:pointer;font-weight:600;font-size:14px;min-height:44p
 .results{margin-top:var(--space-5);background:var(--sheet);color:var(--sheet-muted);padding:var(--space-5);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);scroll-margin-top:var(--space-3)}
 @media (max-width:640px){.results{padding:var(--space-3)}}
 .results:focus{outline:none}
-.results.reveal{animation:reveal .5s var(--ease-out)}
+.results.reveal{animation:reveal .5s var(--ease-premium,var(--ease-out))}
 @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.results.reveal{animation:none}.btn{transition:none}.btn:hover{transform:none}}
 .results h2{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--sheet-text);margin:0 0 var(--space-2);padding-top:var(--space-4);border-top:1px solid var(--sheet-line)}

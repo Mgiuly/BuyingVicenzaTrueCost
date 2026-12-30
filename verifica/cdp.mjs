@@ -29,7 +29,7 @@ const R = { casi: {}, axe: {}, larghezze: {} };
 await vp(1024); await vai(PAGINA);
 R.vuota = await ev(`document.getElementById('res').textContent`);
 await ev(AXE + ';1'); R.axe.vuota = await ev(AXERUN);
-for (const [k, inp] of Object.entries(CASI)) { await ev(compila(inp)); await attesa(300);
+for (const [k, inp] of Object.entries(CASI)) { await ev(compila(inp)); await attesa(1000);
   const e = calcola(inp);
   const t = await ev(`({tasse:document.getElementById('r-tasse').textContent,totale:document.getElementById('r-totale').textContent,imu:document.getElementById('r-imu').textContent,prima:!!document.getElementById('r-prima'),pv:!!document.getElementById('r-pv'),righe:document.querySelectorAll('table.voci tbody tr').length})`);
   const imuAtteso = inp.firstHome ? '€0 a year as your main home — unless the home is in a luxury cadastral category (A/1, A/8 or A/9)' : E(e.imu.amountCent) + ' a year';

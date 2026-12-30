@@ -161,7 +161,7 @@
     "vend=private",
     "btn-print",
     "=undefined",
-    "prezzo"
+    "btn-cal"
   ],
   "frecce": [
     "vat",
@@ -183,17 +183,17 @@
   ],
   "iframe": {
     "apertura": [
-      2054,
-      2099,
-      2054
+      2124,
+      2169,
+      2124
     ],
     "dopo": {
-      "ultimo": 3309,
-      "altezza": "3309px",
+      "ultimo": 3379,
+      "altezza": "3379px",
       "classe": "embedded",
       "h1": "none",
       "brand": "none",
-      "corpo": 3309,
+      "corpo": 3379,
       "scorre": false,
       "target": "_top"
     }
